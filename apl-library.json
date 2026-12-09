@@ -1,20 +1,20 @@
 {
-  "name": "bloomfilter_py",
-  "package": "bloomfilter-py",
-  "version": "1.0.0",
-  "title": "مكتبة bloomfilter_py — مكتبة bloomfilter للغة APL للغة APL",
-  "description": "مكتبة bloomfilter للغة APL. كلمات عربية للغة APL تلف حزمة bloomfilter.",
-  "entry": "bloomfilter_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bloomfilter-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bloomfilter_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bloomfilter_py"
+ "name": "bloomfilter_py",
+ "package": "bloomfilter-py",
+ "version": "1.0.0",
+ "title": "مكتبة bloomfilter_py للغة APL",
+ "description": "مكتبة bloomfilter للغة APL. كلمات عربية للغة APL تلف حزمة bloomfilter.",
+ "entry": "bloomfilter_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bloomfilter-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bloomfilter_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bloomfilter_py"
 }
